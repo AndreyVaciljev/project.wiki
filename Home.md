@@ -1,1 +1,1 @@
-[Модель жизненного цикла проекта](https://github.com/AndreyVaciljev/project.wiki.git)
+[Модель жизненного цикла проекта](https://github.com/AndreyVaciljev/project/wiki/Модель-жизненного-цикла)
