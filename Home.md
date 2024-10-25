@@ -1,1 +1,1 @@
-Welcome to the project wiki!
+[Модель жизненного цикла проекта](https://github.com/AndreyVaciljev/project.wiki.git)
