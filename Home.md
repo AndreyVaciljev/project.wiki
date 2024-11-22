@@ -1,2 +1,2 @@
 [Модель жизненного цикла проекта](https://github.com/AndreyVaciljev/project/wiki/Модель-жизненного-цикла)
-[Функциональные требования](https://github.com/AndreyVaciljev/projectwiki/Функциональные требования)
+[Функциональные требования](https://github.com/AndreyVaciljev/project/wiki/Функциональные-требования)
